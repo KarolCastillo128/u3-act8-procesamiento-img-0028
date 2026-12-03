@@ -2,9 +2,9 @@ import cv2
 import numpy as np
 
 # 1. Cargar la imagen a color y en escala de grises
-img = cv2.imread('aguila.png', cv2.IMREAD_COLOR)
+img = cv2.imread('aguila.jpg', cv2.IMREAD_COLOR)
 if img is None:
-    print("Error: No se pudo cargar 'aguila.png'.")
+    print("Error: No se pudo cargar 'aguila.jpg'.")
     exit()
 
 img_gray = cv2.imread('aguila.png', cv2.IMREAD_GRAYSCALE)
