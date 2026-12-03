@@ -14,7 +14,7 @@
 ![alt text](image-4.png)
 
 ## 06-deteccion-rostro Karol Castillo 0028
-![alt text](image-9.png)
+![alt text](image-10.png)
 
 ## 07-rotacion  Karol Castillo 0028
 ![alt text](image-5.png)
@@ -27,3 +27,6 @@
 
 ## 10-normalizada Karol Castillo 0028
 ![alt text](image-8.png)
+
+## 11-rostro Karol Castillo 0028
+![alt text](image-11.png)
